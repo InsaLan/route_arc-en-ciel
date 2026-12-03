@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Ce dépôt est archivé. Le script a été réécrit dans https://github.com/InsaLan/scripts-reseau/blob/main/autoroute_aec.py
+
 # IP Route Arc-En-Ciel : Automated IP Route Deployment Script
 
 ## Configuration
